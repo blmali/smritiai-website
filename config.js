@@ -11,17 +11,17 @@ const CONFIG = {
     pricing: [
         {
             name: "Starter",
-            price: "$49/mo",
+            price: "5k one time support",
             features: [
                 "Up to 50 pages indexed",
-                "1,000 monthly chats",
+                "1,0000 monthly chats",
                 "Email support",
                 "Basic analytics"
             ]
         },
         {
             name: "Growth",
-            price: "$149/mo",
+            price: "10k half yearly supprt",
             features: [
                 "Up to 500 pages indexed",
                 "10,000 monthly chats",
@@ -32,7 +32,7 @@ const CONFIG = {
         },
         {
             name: "Enterprise",
-            price: "Custom",
+            price: "100k",
             features: [
                 "Unlimited pages",
                 "Unlimited chats",
@@ -43,9 +43,9 @@ const CONFIG = {
         }
     ],
     contact: {
-        email: "hello@smritiai.com",
-        phone: "+91 98765 43210",
-        whatsapp: "https://wa.me/919876543210",
+        email: "supportsmritiai@gmail.com",
+        phone: "+91 6386853780",
+        whatsapp: "https://wa.me/916386853780",
         formEndpoint: "#" // Replace with your backend endpoint or service like Formspree
     },
     socials: {
