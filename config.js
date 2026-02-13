@@ -43,7 +43,7 @@ const CONFIG = {
         }
     ],
     contact: {
-        email: "supportsmritiai@gmail.com",
+        email: "support.smritiai@gmail.com",
         phone: "+91 6386853780",
         whatsapp: "https://wa.me/916386853780",
         formEndpoint: "#" // Replace with your backend endpoint or service like Formspree

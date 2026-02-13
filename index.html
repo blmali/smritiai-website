@@ -179,10 +179,10 @@
                     <p id="contact-email"></p>
                     <p id="contact-phone"></p>
                 </div>
-                <form id="contact-form">
-                    <input type="text" placeholder="Name" required>
-                    <input type="email" placeholder="Email" required>
-                    <textarea placeholder="How can we help?" rows="4" required></textarea>
+                <form id="contact-form" action="mailto:support.smritiai@gmail.com" method="post" enctype="text/plain">
+                    <input type="text" name="name" placeholder="Name" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <textarea name="message" placeholder="How can we help?" rows="4" required></textarea>
                     <button type="submit" class="btn btn-primary">Send Message</button>
                 </form>
             </div>
